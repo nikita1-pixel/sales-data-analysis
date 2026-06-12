@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Databases — rebuilt by the scripts
+*.db
+
+# Large Olist CSVs — download from Kaggle (see README)
+olist_*.csv
+
+# OS / editor
+.DS_Store
+.vscode/
